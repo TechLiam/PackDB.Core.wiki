@@ -2,7 +2,7 @@
 PackDB is an abstracted data access layer that uses MessagePack as the Serializer for the it's data. PackDB has been build to allow for ease to extend individual parts or the whole system if desired.
 
 # Getting started
-If you would like instructions on how to get started with PackDB please use the getting started page
+If you would like instructions on how to get started with PackDB please use the [getting started page](https://github.com/TechLiam/PackDB/wiki/Getting-started)
 
 # What can use PackDB
 PackDB was created to be used with .Net solutions the main systems that might use this are:
