@@ -1,0 +1,3 @@
+To get started with PackDB the first thing you will need to think about is where you would like to start storing data. Currently the project supports offically only one place and that is the OS file system. If the OS file system is how you would like to start then please use the OS File System storage section of the getting started side.
+
+If you would like to extend PackDB to use a different storage system then please use the getting started extending PackDB section which will talk you though the steps you'll need to take to extend PackDB to your needs.
