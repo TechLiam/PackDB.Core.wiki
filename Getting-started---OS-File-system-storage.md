@@ -97,3 +97,18 @@ Still nice and simple and easy to use.
 If you where to now run your application and trigger this code you would see in the data folder (or the location you set for your data manager) a subfolder called "Person" (this is taken from the name of the class) and a file called "1.data". You have now stored your first PackDB file.
 
 If you now run your application again without deleting the file then the data will be overridden everytime you trigger the write action so updating data is as simple as calling write.
+
+## Reading data
+There are three ways to read data with PackDB we will look at each one seperatly.
+
+### Read by Id
+
+### Read multiple by Id
+
+### Read Index
+
+## Deleting
+
+## Restoring
+
+## Getting the next Id
