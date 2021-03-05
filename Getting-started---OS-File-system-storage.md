@@ -63,7 +63,7 @@ Now we have a data manager we can look at how you might use it. From this point 
 ## Writing data
 We will start by looking at how we can get our person data class to be stored. To do this we will need to write the following code:
 ``` csharp
-_dataManager.Write(new Person
+var success = _dataManager.Write(new Person
 {
     Firstname = "Jane",
     Lastname = "Doe",
@@ -84,7 +84,7 @@ The Key attribute is also a MessagePack concept that PackDB has inherited. This 
 
 Now we have changed the Person data class we can change our code that is calling the write method to this:
 ``` csharp
-_dataManager.Write(new Person
+var success = _dataManager.Write(new Person
 {
     Id = 1,
     Firstname = "Jane",
@@ -98,12 +98,34 @@ If you where to now run your application and trigger this code you would see in 
 
 If you now run your application again without deleting the file then the data will be overridden everytime you trigger the write action so updating data is as simple as calling write.
 
+The write method returns a true when the saving the data was successful and false if it fails.
+
 ## Reading data
 There are three ways to read data with PackDB we will look at each one seperatly.
 
 ### Read by Id
+The first way to read your data out of PackDB is to use the Read method passing in a single Id this method will then return ether the data object populated with the data stored in the file for that Id or null.
+
+So to read the data we stored in the write section we can do the following:
+``` csharp
+var personData = _dataManager.Read<Person>(1);
+```
+We can then use the data that was stored or update the values and then write the data back.
 
 ### Read multiple by Id
+The next way is to read more than one set of data back at once to do this you can just provide the read method with an IEnumerable<int> of Ids you want to load and the data manager should return an IAsyncEnumerable of your data type back.
+
+So if we had three person records stored in our example we could get all three with the following:
+``` csharp
+var people = dataManager.Read<Person>(new []{1,2,3});
+```
+Then we could iterate over these like so:
+``` csharp
+await foreach (var person in people)
+{
+    //Some code to handle the data
+}
+```
 
 ### Read Index
 
