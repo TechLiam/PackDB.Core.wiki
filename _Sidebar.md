@@ -5,3 +5,4 @@
     * [Audit worker](https://github.com/TechLiam/PackDB.Core/wiki/Audit-Worker)
     * [Index worker](https://github.com/TechLiam/PackDB.Core/wiki/Index-Worker)
   * [Extentions entry points](https://github.com/TechLiam/PackDB.Core/wiki/Extentions-entry-points)
+  * [Advnced extentions](https://github.com/TechLiam/PackDB.Core/wiki/Workers)
