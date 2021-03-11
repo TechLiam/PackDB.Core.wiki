@@ -6,3 +6,7 @@
     * [Index worker](https://github.com/TechLiam/PackDB.Core/wiki/Index-Worker)
   * [Extentions entry points](https://github.com/TechLiam/PackDB.Core/wiki/Extentions-entry-points)
   * [Advnced extentions](https://github.com/TechLiam/PackDB.Core/wiki/Advanced-exntentions)
+    * [Audit generator](https://github.com/TechLiam/PackDB.Core/wiki/Audit-generator)
+    * [Semaphore factory](https://github.com/TechLiam/PackDB.Core/wiki/Semaphore-factory)
+    * [Serializer](https://github.com/TechLiam/PackDB.Core/wiki/Serializer)
+    * [Data manager](https://github.com/TechLiam/PackDB.Core/wiki/Data-Manager)
