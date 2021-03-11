@@ -2,7 +2,7 @@ Extending PackDB is core the concept of PackDB, so we have worked to try and mak
 To get started extending PackDB, you will have to create implementations for the following
 * Data worker
 * Audit worker
-* Indexing worker
+* Index worker
 
 You can also extend the following for more advanced extensions that maybe need more changes for PackDB:
 * Audit generator
