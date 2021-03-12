@@ -13,7 +13,7 @@ The write method should allow for data to be create new and update existing data
 Task<bool> Write<TDataType>(int id, TDataType data) where TDataType : DataEntity;
 ```
 
-The Id is the id that the data manager has provided for the data.
+The Id is the id that the data manager has provided for the data in the default data worker this will be the Id property from the data object but other data managers may not use this as the Id when calling the write method.
 
 ## Commit
 The commit method is intened to commit the staged data that has been propered by a write method call for the specific data id.
