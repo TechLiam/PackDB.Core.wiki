@@ -80,3 +80,6 @@ Task<AuditLog> ReadAllEvents<TDataType>(int id) where TDataType : DataEntity;
 ```
 The method takes in the id of a data object.
 The method returns an audit log which is a collection of AuditEntry which is an object that represents a single event.
+
+# Marking the data object to be audited
+A data object can be marked a auditable by adding an AuditAttribute to the class or a parent class.
