@@ -54,7 +54,7 @@ Task<bool> RollbackEvent<TDataType>(TDataType data) where TDataType : DataEntity
 The method takes in the data object that was restored so that each property can be audited with the values that have been restored.
 If the event is stage successfully then true is returned.
 
-### CommitEvents
+## CommitEvents
 The CommitEvents method is called when the data manager has commited the data and want the audit to be commited to the data store.
 
 ``` csharp
@@ -63,7 +63,7 @@ Task<bool> CommitEvents<TDataType>(TDataType data) where TDataType : DataEntity;
 The method takes in the data object that is to be audited this can be used to identify the audit events that are staged.
 If the events are committed successfully then true is returned.
 
-### DiscardEvents
+## DiscardEvents
 The DiscardEvents method is called when the data manager has failed commited the data and want the audit events that are staged to be discarded.
 
 ``` csharp
@@ -72,7 +72,7 @@ Task<bool> DiscardEvents<TDataType>(TDataType data) where TDataType : DataEntity
 The method takes in the data object that is to be audited this can be used to identify the audit events that are staged.
 If the events are discarded successfully then true is returned.
 
-### ReadAllEvents
+## ReadAllEvents
 The ReadAllEvents method can be called by the data manager to get all the audit logs for a specific data object.
 
 ``` csharp
