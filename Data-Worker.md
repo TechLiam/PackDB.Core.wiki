@@ -47,3 +47,32 @@ This method is used to undo any changes to data that have been commited. The rol
 ``` csharp
 Task Rollback<TDataType>(int id, TDataType data) where TDataType : DataEntity;
 ```
+
+## Read
+This method should retreave the data from the storage system as a desirialized object.
+
+``` csharp
+Task<TDataType> Read<TDataType>(int id) where TDataType : DataEntity;
+```
+
+## Exists
+The data manager or the user of the data manager may wish to know if the data exists in the storage system. The exists method should return true if the data is commited to the store and false if not.
+``` csharp
+Task<bool> Exists<TDataType>(int id) where TDataType : DataEntity;
+```
+
+## Delete
+Data needs to be deleted this method should preform operations that result in the data not being returned by the read method and the exists method not returning the data. Also any data that has been deleted should be allowed to be recreated using the write method.
+
+``` csharp
+Task<bool> Delete<TDataType>(int id) where TDataType : DataEntity;
+```
+
+## Undelete
+Some implmentations of the data worker may wish to allow soft deletion of data in the case you need to implment the undelete method so that is restores the data to it's last known commited state. If you implmentation will not allow data to be soft deleted or restored then you should return false from this method.
+
+``` csharp
+Task<bool> Undelete<TDataType>(int id) where TDataType : DataEntity;
+```
+
+The id is the id of the data that is deleted currently that should be restored.
