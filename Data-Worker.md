@@ -76,3 +76,6 @@ Task<bool> Undelete<TDataType>(int id) where TDataType : DataEntity;
 ```
 
 The id is the id of the data that is deleted currently that should be restored.
+
+## Next id
+The next id method should return the next valid id that can be used by the data manager to create a new record in the storage system
