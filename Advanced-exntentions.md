@@ -1,1 +1,2 @@
-To be done!
+Some more advanced extentions of PackDB might require some of the other parts of PackDB being changed for you specific use case.
+In the following pages we will look at each class that can be implmented to provide even more flexability.
