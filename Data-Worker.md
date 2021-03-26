@@ -55,6 +55,13 @@ This method should retreave the data from the storage system as a desirialized o
 Task<TDataType> Read<TDataType>(int id) where TDataType : DataEntity;
 ```
 
+## Read all
+This method reads all the data for the data type from the data store
+
+``` csharp
+IAsyncEnumerable<TDataType> ReadAll<TDataType>() where TDataType : DataEntity;
+```
+
 ## Exists
 The data manager or the user of the data manager may wish to know if the data exists in the storage system. The exists method should return true if the data is commited to the store and false if not.
 ``` csharp
